@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oral Dent Integral Plus</title>
+<meta name="claude:search" content="Página web de una clínica odontológica en Bogotá. Abre con un antes y después deslizable dentro de un círculo, con el consultorio de fondo; sigue con un selector de molestias, resultados, tratamientos en movimiento, especialidades, equipo de trabajo, opiniones, mapa, horario, agenda por WhatsApp y preguntas. Colores turquesa y verde del logo.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Condensed:wght@600;700;800&family=Fira+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--deep:#04505d;--teal:#007d8f;--aqua:#5ccfdd;--green:#2f8540;--leaf:#8fdc8f;--mist:#e3f5f7;--ink:#0b2f36;--mut:#45636a;--line:#c3e2e6;--hd:"Fira Sans Condensed","Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:84px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 "Fira Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--hd);line-height:1.05;margin:0;text-wrap:balance}h2{font-size:clamp(32px,4.6vw,52px);font-weight:800}h3{font-size:24px;font-weight:700}
+p{margin:0}a{color:inherit}img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}
+.w{max-width:1240px;margin:0 auto;padding-inline:20px}section{padding-block:clamp(60px,8vw,104px)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:60ch;margin-top:16px}.dark{background:var(--deep);color:#fff}.dark .lead{color:#c9e9ed}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border-radius:999px;border:2px solid transparent;font:700 19px/1.1 var(--hd);text-decoration:none;text-align:center}
+.wa{background:var(--green);color:#fff}.wa:hover{background:#256c33}.ghost{border-color:currentColor;background:none}.ghost:hover{background:#ffffff1f}
+:focus-visible{outline:3px solid #f2b705;outline-offset:3px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,5vw,72px);align-items:center}
+.note{font-size:14px;color:var(--mut);margin-top:22px}.dark .note{color:#a9d5db}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--mist);font-size:15px}.top .w{display:flex;flex-wrap:wrap;gap:2px 22px;justify-content:space-between;padding-block:8px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:#9ab0b4;margin-right:8px}.dot.on{background:#36a44a}
+nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}nav .w{display:flex;align-items:center;gap:22px;height:76px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px/1 var(--hd);color:var(--teal)}.logo img{width:54px}.logo i{font-style:normal;color:var(--green)}
+.links{display:flex;gap:22px;margin-left:auto;font-size:16px}.links a{text-decoration:none;padding:10px 0}.links a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:6px}
+nav .btn{white-space:nowrap;min-height:46px;font-size:17px;padding:8px 20px}
+@media(max-width:980px){.links{display:none}nav .btn{margin-left:auto}}@media(max-width:440px){.logo{font-size:17px}.logo img{width:44px}nav .w{gap:10px}nav .btn{padding:8px 14px;font-size:16px}}
+</style>
+<div class="top"><div class="w"><span><span class="dot" data-dot></span><span data-open>Lunes a viernes de 9 a. m. a 5 p. m.</span></span><span>Calle 174 # 45-24, Bogotá</span></div></div>
+<nav aria-label="Principal"><div class="w">
+  <a class="logo" href="#inicio"><img src="assets/iso.png" alt=""><span><i>Oral Dent</i> Integral Plus</span></a>
+  <div class="links"><a href="#casos">Resultados</a><a href="#tratamientos">Tratamientos</a><a href="#especialidades">Especialidades</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a><a href="#faq">Preguntas</a></div>
+  <a class="btn wa" data-wa="Hola, quiero agendar una cita en Oral Dent Integral Plus">Agendar cita</a>
+</div></nav>
+
+<style>
+.hero{position:relative;isolation:isolate;padding-block:clamp(32px,4.5vw,64px);overflow:hidden;background:#fff}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url(assets/consultorio.jpg) 50% 42%/cover}.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#ffffffeb 0,#ffffffd9 42%,#ffffff80 72%,#ffffff66)}
+.hero .lead{color:#1d444c;font-weight:500}.hero .ghost{background:#ffffffb3;color:var(--deep)}.hero .ghost:hover{background:#fff}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);grid-template-areas:"t c" "b c";column-gap:clamp(24px,5vw,72px);grid-template-rows:auto 1fr}
+.ht{grid-area:t;align-self:end;padding-top:clamp(0px,4vw,56px)}.hb{grid-area:b}.hc{grid-area:c}
+.hero h1{font-size:clamp(38px,5.4vw,68px);font-weight:800;line-height:1}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+/* el aro creciente del logo enmarca el antes y después */
+.moon{position:relative;width:100%;max-width:590px;aspect-ratio:1;margin-inline:auto}
+.moon::before{content:"";position:absolute;inset:0;border-radius:50%;background:linear-gradient(200deg,#19b3c3,#007d8f 48%,#3f9a49);--m:radial-gradient(47.5% 47.5% at 46% 50%,#0000 99.6%,#000);-webkit-mask:var(--m);mask:var(--m)}
+.moon .ba{position:absolute;inset:5% 9% 5% 1%;aspect-ratio:auto;border-radius:50%}
+.ba{--p:50%;position:relative;overflow:hidden;background:#02333c;user-select:none;touch-action:pan-y;border-radius:14px;aspect-ratio:842/440}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}.ba .af{clip-path:inset(0 0 0 var(--p))}
+.bar{position:absolute;inset-block:0;left:var(--p);width:4px;background:#fff;transform:translateX(-50%);pointer-events:none}
+.knob{position:absolute;top:var(--k,50%);left:var(--p);width:54px;height:54px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;pointer-events:none;color:var(--teal)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}.ba input:focus-visible~.knob{outline:4px solid #f2b705}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);grid-template-areas:"t" "c" "b";grid-template-rows:none;row-gap:22px}.moon{max-width:440px}.hero::after{background:#ffffffd1}}
+</style>
+<header class="hero" id="inicio"><div class="w">
+  <div class="ht"><h1>Mira cuánto puede cambiar una sonrisa</h1></div>
+  <div class="hc">
+    <div class="moon"><div class="ba" id="heroba" style="--k:78%"><img src="assets/h-antes.jpg" alt="Sonrisa antes: dientes amarillos y desgastados"><img class="af" src="assets/h-despues.jpg" alt="Sonrisa después: dientes blancos y parejos"><input type="range" min="0" max="100" value="50" aria-label="Deslizar entre el antes y el después"><div class="bar"></div><div class="knob"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></div></div></div>
+  </div>
+  <div class="hb"><p class="lead">Odontología humanizada en el norte de Bogotá: te escuchamos, te explicamos tu caso y reunimos siete especialidades en un mismo lugar.</p>
+    <div class="cta"><a class="btn wa" data-wa="Hola, quiero una valoración de mi sonrisa en Oral Dent Integral Plus">Agendar mi valoración</a><a class="btn ghost" href="#tratamientos">Ver tratamientos</a></div></div>
+</div></header>
+
+<style>
+.mq{background:var(--green);color:#fff;overflow:hidden;padding:14px 0;font:700 21px var(--hd)}.mq div{display:flex;width:max-content;animation:mq 38s linear infinite}.mq:hover div{animation-play-state:paused}.mq span{padding-right:56px}@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<style>
+.sel{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:36px}
+.opts{display:grid;align-content:start}.opts button{display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:62px;padding:12px 4px;background:none;border:0;border-bottom:2px solid var(--line);text-align:left;font:600 clamp(20px,2vw,25px)/1.15 var(--hd)}
+.opts button:hover{color:var(--teal)}.opts button[aria-pressed=true]{color:var(--teal);border-color:var(--teal)}.opts button::after{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:3px solid var(--line)}.opts button[aria-pressed=true]::after{border-color:var(--teal);background:var(--teal);box-shadow:inset 0 0 0 3px #fff}
+.ans{background:var(--teal);color:#fff;border-radius:4px 120px 4px 4px;padding:clamp(26px,4vw,48px);display:flex;flex-direction:column;align-items:flex-start;gap:16px;min-height:380px;justify-content:center}
+.ans h3{font-size:clamp(30px,3.4vw,42px)}.ans .wa{margin-top:8px;background:#fff;color:var(--deep)}.ans .wa:hover{background:var(--mist)}
+@media(max-width:860px){.sel{grid-template-columns:minmax(0,1fr)}.ans{min-height:320px;border-top-right-radius:80px}}
+</style>
+<section id="molestias"><div class="w">
+  <h2>¿Qué te gustaría resolver?</h2><p class="lead">Elige lo que más se parece a tu caso y te contamos por dónde se suele empezar.</p>
+  <div class="sel"><div class="opts" id="opts"></div><div class="ans" aria-live="polite"><h3 id="ah"></h3><p id="ap"></p><a class="btn wa" id="aw">Contar mi caso por WhatsApp</a></div></div>
+</div></section>
+
+<style>
+.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,40px);margin-top:36px}.cg h3{margin-top:16px}
+@media(max-width:760px){.cg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="dark" id="casos"><div class="w">
+  <h2>Resultados</h2>
+  <div class="cg" id="cases"></div>
+  <p class="note">Imágenes de referencia. El resultado depende de cada paciente y se define en la valoración.</p>
+</div></section>
+
+<style>
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 26px}.tabs button{min-height:50px;padding:8px 24px;border-radius:999px;border:2px solid var(--teal);background:#fff;font:700 20px var(--hd);color:var(--teal)}.tabs button:hover{background:var(--mist)}.tabs button[aria-selected=true]{background:var(--teal);color:#fff}
+.pv{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(22px,4vw,60px);align-items:center}
+.stage{position:relative;background:#02333c;border-radius:4px 4px 110px 4px;overflow:hidden;aspect-ratio:3/2}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 0s .45s}.stage img.on{opacity:1;z-index:1;transition:opacity .45s}
+.pv h3{font-size:clamp(32px,3.8vw,46px)}.pv p{color:var(--mut);font-size:19px;margin:12px 0 24px}
+@media(max-width:860px){.pv{grid-template-columns:minmax(0,1fr)}.stage{border-bottom-right-radius:70px}.pv>div:last-child{min-height:190px}}
+@media(max-width:480px){.tabs{gap:6px}.tabs button{flex:1 1 auto;padding:6px 12px;font-size:17px}}
+</style>
+<section id="tratamientos"><div class="w">
+  <h2>Así se hace tu tratamiento</h2>
+  <div class="tabs" role="tablist" aria-label="Tratamientos" id="tabs"></div>
+  <div class="pv" role="tabpanel" id="panel"><div class="stage" id="stage"></div><div><h3 id="th"></h3><p id="tp"></p><a class="btn wa" id="tw">Preguntar por este tratamiento</a></div></div>
+  <p class="note">Imágenes ilustrativas. Cada tratamiento se ajusta a tu caso.</p>
+</div></section>
+
+<style>
+.esp{background:var(--mist)}.esp .g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(28px,5vw,72px);align-items:start}
+.pic{position:sticky;top:104px}.pic img{width:100%;aspect-ratio:1/1.02;object-fit:cover;border-radius:110px 4px 4px 4px}.pic p{margin-top:12px;font-size:15px;color:var(--mut)}
+.esp details{border-bottom:2px solid #a9d6db}.esp summary,.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:66px;padding:12px 0;font:700 clamp(22px,2.3vw,29px)/1.12 var(--hd)}
+summary::-webkit-details-marker{display:none}summary::after{content:"";flex:none;width:20px;height:20px;background:linear-gradient(var(--teal) 0 0) center/100% 3px no-repeat,linear-gradient(var(--teal) 0 0) center/3px 100% no-repeat;transition:transform .25s}details[open]>summary::after{transform:rotate(45deg)}summary:hover{color:var(--teal)}
+details div{padding:0 34px 22px 0;color:var(--mut)}details div a{display:inline-block;margin-top:10px;color:var(--green);font-weight:600;text-underline-offset:5px}
+@media(max-width:860px){.esp .g{grid-template-columns:minmax(0,1fr)}.pic{position:static}.pic img{aspect-ratio:4/3;border-top-left-radius:70px}}
+</style>
+<section class="esp" id="especialidades"><div class="w g">
+  <div class="pic"><img src="assets/consultorio.jpg" alt="Consultorio 2 con silla odontológica negra y paredes tipo mármol" loading="lazy"><p>Uno de nuestros consultorios.</p></div>
+  <div><h2 style="margin-bottom:20px">Siete especialidades, una sola clínica</h2><div id="esp"></div></div>
+</div></section>
+
+<style>
+.val ul{list-style:none;margin:0;padding:0}.val li{display:flex;gap:16px;align-items:center;padding:17px 0;border-bottom:1px solid #ffffff40;font:600 clamp(20px,2vw,24px)/1.2 var(--hd)}.val li svg{flex:none;color:var(--leaf)}
+</style>
+<section class="dark val" id="valoracion"><div class="w two">
+  <div><h2>Empieza por saber qué necesitas</h2><p class="lead">En la valoración revisamos tu boca y te explicamos las opciones en palabras sencillas. Tú decides cuándo empezar.</p><div class="cta"><a class="btn wa" data-wa="Hola, quiero apartar mi cita de valoración en Oral Dent Integral Plus">Apartar mi valoración</a></div></div>
+  <ul id="vals"></ul>
+</div></section>
+
+<style>
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:40px}.doc{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:24px;align-items:end}
+.ph{aspect-ratio:4/5;background:var(--mist);border-radius:110px 4px 4px 4px;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;padding:16px;font-size:15px;color:var(--mut)}.ph img{width:min(130px,70%)}
+.doc:nth-child(2) .ph{background:#e6f4e7}.doc h3{font-size:clamp(26px,2.5vw,34px)}.doc p{color:var(--mut);margin-top:10px}
+@media(max-width:1000px){.doc{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.team{grid-template-columns:minmax(0,1fr)}.ph{aspect-ratio:1;border-top-left-radius:70px}}
+</style>
+<section id="equipo"><div class="w">
+  <h2>Equipo de trabajo</h2>
+  <div class="team">
+    <article class="doc"><div class="ph"><img src="assets/iso.png" alt="">Foto pendiente</div><div><h3>Dra. Daniela Alejandra Manzanares</h3><p>Especialidad y trayectoria por confirmar.</p></div></article>
+    <article class="doc"><div class="ph"><img src="assets/iso.png" alt="">Foto pendiente</div><div><h3>Segundo especialista</h3><p>Nombre, especialidad y trayectoria por confirmar.</p></div></article>
+  </div>
+</div></section>
+
+<style>
+.rev{background:var(--teal);color:#fff}.rg{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);margin-top:36px}
+blockquote{margin:0;display:flex;flex-direction:column;justify-content:space-between}.q2 p{font:700 clamp(26px,2.9vw,38px)/1.16 var(--hd)}
+.who{margin-top:22px;padding-top:16px;border-top:2px solid #ffffff66;font:700 21px var(--hd)}.who span{display:block;font:400 15px "Fira Sans"}
+@media(max-width:860px){.rg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="rev" id="opiniones"><div class="w">
+  <h2>Lo que cuentan los pacientes</h2>
+  <div class="rg">
+    <blockquote class="q2"><p>Siempre nos han atendido con mucha amabilidad y profesionalismo […] Es un lugar que recomendamos con toda confianza.</p><footer class="who">Yasid Quant<span>Reseña en Google</span></footer></blockquote>
+    <blockquote class="q2"><p>Buen servicio, seguro y sincero</p><footer class="who">Anghello Diaz S.<span>Reseña en Google</span></footer></blockquote>
+  </div>
+</div></section>
+
+<style>
+.st{list-style:none;counter-reset:s;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,56px)}.st li{counter-increment:s;border-top:4px solid var(--green);padding-top:18px}.st li::before{content:counter(s);display:block;font:800 60px/1 var(--hd);color:var(--green);margin-bottom:10px}.st p{color:var(--mut);margin-top:8px}
+@media(max-width:760px){.st{grid-template-columns:minmax(0,1fr)}}
+.faq{background:var(--mist)}.faq .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:clamp(20px,5vw,72px)}.faq details{border-bottom:2px solid #a9d6db}.faq summary{font-size:clamp(20px,2vw,24px)}
+@media(max-width:860px){.faq .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section><div class="w"><h2>Agendar toma tres pasos</h2><ol class="st">
+  <li><h3>Escríbenos por WhatsApp</h3><p>Cuéntanos qué te molesta o qué te gustaría mejorar.</p></li>
+  <li><h3>Ven a tu valoración</h3><p>Revisamos tu caso y resolvemos tus preguntas.</p></li>
+  <li><h3>Empieza tu tratamiento</h3><p>Con un plan claro y las citas que se ajusten a tu horario.</p></li></ol></div></section>
+
+
+
+<style>
+.hrs{width:100%;border-collapse:collapse;margin:24px 0;font-size:18px}.hrs th,.hrs td{text-align:left;padding:13px 10px;border-bottom:1px solid var(--line);font-weight:400}.hrs td{text-align:right;white-space:nowrap}.hrs .now{background:var(--mist)}.hrs .now th,.hrs .now td{font-weight:600}
+.dat{font-style:normal;display:grid;gap:8px}.dat a{text-underline-offset:4px;overflow-wrap:anywhere}
+form{background:var(--deep);color:#fff;border-radius:4px 110px 4px 4px;padding:clamp(26px,4vw,46px)}form h3{font-size:34px;max-width:9em}label{display:block;margin:18px 0 6px;font-weight:500}
+form input,form select{width:100%;min-height:52px;border-radius:6px;border:2px solid #6fb3bd;background:#fff;color:var(--ink);font:17px "Fira Sans",sans-serif;padding:0 14px}form .btn{width:100%;margin-top:26px}
+.mh{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end;justify-content:space-between;margin-bottom:34px}
+.gm{position:relative;height:clamp(340px,40vw,500px);overflow:hidden;background:var(--mist)}.gm iframe{display:block;border:0;width:100%;height:100%}.gm>a>img{width:100%;height:100%;object-fit:cover;object-position:50% 48.2%}.gm small{position:absolute;right:0;bottom:0;background:#ffffffe0;padding:3px 10px;font-size:13px}
+.pin{position:absolute;left:50%;top:48.2%;transform:translate(-50%,calc(-100% - 14px));display:flex;align-items:center;gap:10px;background:#fff;border:3px solid var(--teal);border-radius:999px;padding:6px 20px 6px 8px;font:700 20px/1.1 var(--hd);color:var(--deep);white-space:nowrap}.pin img{width:42px}.pin::after{content:"";position:absolute;left:50%;top:100%;transform:translateX(-50%);border:12px solid #0000;border-top:16px solid var(--teal);border-bottom:0}
+</style>
+<section class="map" id="mapa" style="padding-bottom:0"><div class="w mh"><div><h2>Cómo llegar</h2><p class="lead">Calle 174 # 45-24, Bogotá, junto a la Autopista Norte.</p></div><a class="btn wa" href="https://www.google.com/maps/place/Oral+Dent+Integral+Plus/@4.7547082,-74.0467889,17z/data=!4m6!3m5!1s0x8e3f8521ead1c549:0xd5d29fd91d9f3be4!8m2!3d4.7547082!4d-74.0467889" target="_blank" rel="noopener">Abrir en Google Maps</a></div>
+<div class="gm" id="gm"><a href="https://www.google.com/maps/place/Oral+Dent+Integral+Plus/@4.7547082,-74.0467889,17z/data=!4m6!3m5!1s0x8e3f8521ead1c549:0xd5d29fd91d9f3be4!8m2!3d4.7547082!4d-74.0467889" target="_blank" rel="noopener" aria-label="Abrir la ubicación en Google Maps"><img src="assets/mapa.jpg" alt="Mapa: la clínica queda en la Calle 174, al lado de la Autopista Norte"><span class="pin"><img src="assets/iso.png" alt="">Oral Dent Integral Plus</span></a><small>Mapa © colaboradores de OpenStreetMap</small></div></section>
+<section id="contacto"><div class="w two">
+  <div><h2>Te esperamos</h2>
+    <table class="hrs" id="hrs"><tr data-d="1"><th scope="row">Lunes a viernes</th><td>9:00 a. m. – 5:00 p. m.</td></tr><tr data-d="6"><th scope="row">Sábados</th><td>9:00 a. m. – 1:00 p. m.</td></tr><tr data-d="0"><th scope="row">Domingos</th><td>Cerrado</td></tr></table>
+    <address class="dat"><span>Calle 174 # 45-24, Bogotá</span><a data-wa="Hola, quiero información de Oral Dent Integral Plus">WhatsApp 312 387 3693</a><a href="mailto:oraldent18@gmail.com">oraldent18@gmail.com</a></address></div>
+  <form id="f"><h3>Aparta tu cita</h3><label for="fn">Tu nombre</label><input id="fn" autocomplete="name"><label for="ft">¿Qué necesitas?</label><select id="ft"></select><label for="fh">¿Cuándo te queda mejor?</label><select id="fh"><option>Entre semana en la mañana</option><option>Entre semana en la tarde</option><option>Sábado en la mañana</option></select><a class="btn wa" id="fs">Enviar por WhatsApp</a></form>
+</div></section>
+
+
+<style>
+footer.pie{padding:34px 0 100px;font-size:15px;color:var(--mut)}.pie .w{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}.pie img{width:190px}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--green);border:3px solid #fff;display:grid;place-items:center}.fab:hover{background:#256c33}
+</style>
+<section class="faq" id="faq"><div class="w"><div><h2>Preguntas frecuentes</h2><div class="cta"><a class="btn wa" data-wa="Hola, tengo una pregunta para Oral Dent Integral Plus">Hacer otra pregunta</a></div></div><div id="faqs"></div></div></section>
+<footer class="pie"><div class="w"><img src="assets/logo.png" alt="Oral Dent Integral Plus" loading="lazy"><span>© 2026 Oral Dent Integral Plus</span><span>Calle 174 # 45-24, Bogotá</span></div></footer>
+<a class="fab" data-wa="Hola, quiero información de Oral Dent Integral Plus" aria-label="Escribir por WhatsApp"><svg width="32" height="32" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2c0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+<script>
+{
+const PHONE='573123873693'; // número de WhatsApp de la clínica
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const wa=(a,t)=>{a.href='https://wa.me/'+PHONE+'?text='+encodeURIComponent(t);a.target='_blank';a.rel='noopener'};
+$$('[data-wa]').forEach(a=>wa(a,a.dataset.wa));
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+const esp=[
+['Odontología general','Revisiones, limpieza y arreglo de caries para mantener sanos tus dientes y encías.'],
+['Ortodoncia','Alinea los dientes torcidos o montados y corrige la forma en que muerdes.'],
+['Endodoncia','Trata el nervio del diente cuando hay una caries profunda o una infección, para conservarlo siempre que sea posible.'],
+['Rehabilitación oral','Recupera la forma, el color y la función de dientes gastados, fracturados o perdidos.'],
+['Cirugía oral','Extracciones, cordales y otros procedimientos quirúrgicos de la boca.'],
+['Implantología','Reemplaza la raíz de un diente perdido con un implante que sostiene una corona fija.'],
+['Prótesis','Repone uno, varios o todos los dientes con piezas fijas o removibles.']];
+$('#mq').innerHTML=[...esp,...esp,...esp,...esp].map(e=>`<span>${e[0]}</span>`).join('');
+$('#esp').innerHTML=esp.map((e,i)=>`<details name="esp"${i?'':' open'}><summary>${e[0]}</summary><div>${e[1]}<br><a data-e="${i}">Preguntar por ${e[0].toLowerCase()}</a></div></details>`).join('');
+$$('[data-e]').forEach(a=>wa(a,'Hola, quiero información sobre '+esp[a.dataset.e][0].toLowerCase()));
+$('#ft').innerHTML='<option>Valoración general</option>'+esp.map(e=>`<option>${e[0]}</option>`).join('');
+
+const pains=[
+['Me duele una muela','Endodoncia u odontología general','Primero se busca la causa del dolor. Si la caries llegó al nervio, la endodoncia puede salvar el diente.'],
+['Tengo los dientes torcidos','Ortodoncia','Se estudia tu mordida y cómo están ubicados los dientes para definir el plan y el tiempo de tratamiento.'],
+['Me falta un diente','Implantología o prótesis','Se revisa el hueso y los dientes vecinos para saber si te conviene un implante, un puente o una prótesis.'],
+['Mis dientes están gastados o manchados','Rehabilitación oral','Se define si basta con una limpieza o si conviene restaurar la forma y el color de los dientes.'],
+['Me sangran las encías','Odontología general','Casi siempre se empieza por una limpieza profesional y una revisión de las encías.'],
+['Hace tiempo no voy al odontólogo','Odontología general','Una revisión completa y una limpieza te dicen en qué estado está tu boca. Es normal retomar, sin regaños.']];
+$('#opts').innerHTML=pains.map((p,i)=>`<button type="button" data-i="${i}">${p[0]}</button>`).join('');
+const pick=i=>{$$('#opts button').forEach((b,j)=>b.setAttribute('aria-pressed',i==j));$('#ah').textContent=pains[i][1];$('#ap').textContent=pains[i][2];wa($('#aw'),`Hola, les cuento mi caso: ${pains[i][0].toLowerCase()}. Quiero una valoración.`)};
+$('#opts').onclick=e=>{const b=e.target.closest('button');if(b)pick(+b.dataset.i)};pick(0);
+
+const knob=$('.knob').outerHTML;
+$('#cases').innerHTML=[
+['c2','Ortodoncia'],
+['c1','Diseño de sonrisa']
+].map(c=>`<article><div class="ba"><img src="assets/${c[0]}-antes.jpg" alt="${c[1]}, antes"><img class="af" src="assets/${c[0]}-despues.jpg" alt="${c[1]}, después"><input type="range" min="0" max="100" value="50" aria-label="Antes y después de ${c[1].toLowerCase()}"><div class="bar"></div>${knob}</div><h3>${c[1]}</h3></article>`).join('');
+const set=(b,v)=>{b.style.setProperty('--p',v+'%');b.querySelector('input').value=v};
+$$('.ba').forEach((b,i)=>{const n=b.querySelector('input');n.step='any';b.ph=i*1.3;n.oninput=()=>{b.rest=performance.now()+5000;b.style.setProperty('--p',n.value+'%')};
+n.onkeydown=e=>{const d={ArrowLeft:-5,ArrowDown:-5,ArrowRight:5,ArrowUp:5}[e.key];if(d){e.preventDefault();b.rest=performance.now()+5000;set(b,Math.min(100,Math.max(0,+n.value+d)))}}});
+// las fotos pasan solas del antes al después; si alguien las mueve, esperan 5 segundos
+if(!calm){const seen=new Set(),eye=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target)));$$('.ba').forEach(b=>eye.observe(b));let last=0;
+const run=t=>{const dt=Math.min(50,t-last);last=t;seen.forEach(b=>{if(t<(b.rest||0)){const v=+b.querySelector('input').value;b.ph=Math.acos(Math.max(-1,Math.min(1,(v-50)/42)));return}b.ph+=dt/1300;set(b,50+42*Math.cos(b.ph))});requestAnimationFrame(run)};requestAnimationFrame(run)}
+
+const tr=[['l','Limpieza dental','Retira el sarro que el cepillo no alcanza a quitar.',9,650],['i','Implante dental','Reemplaza un diente perdido por uno fijo.',9,900],['o','Ortodoncia','Alinea los dientes poco a poco.',4,1300]];
+let tm;
+const tab=i=>{clearTimeout(tm);const t=tr[i];$$('#tabs button').forEach((b,j)=>b.setAttribute('aria-selected',i==j));$('#th').textContent=t[1];$('#tp').textContent=t[2];wa($('#tw'),'Hola, quiero información sobre '+t[1].toLowerCase());
+let k=calm?t[3]-1:0;$('#stage').innerHTML=Array.from({length:t[3]},(_,j)=>`<img src="assets/${t[0]}${j}.jpg" alt="${j==k?t[1]:''}"${j==k?' class="on"':''}>`).join('');
+if(calm)return;const im=[...$('#stage').children],nx=()=>{im[k].classList.remove('on');k=(k+1)%im.length;im[k].classList.add('on');tm=setTimeout(nx,k==im.length-1?2400:t[4])};tm=setTimeout(nx,1200)};
+$('#tabs').innerHTML=tr.map(t=>`<button type="button" role="tab" aria-controls="panel">${t[1]}</button>`).join('');$$('#tabs button').forEach((b,i)=>b.onclick=()=>tab(i));tab(0);
+
+$('#vals').innerHTML=['Revisión de dientes, encías y mordida','Explicación de lo que encontramos','Opciones de tratamiento para tu caso','Plan y presupuesto antes de empezar'].map(t=>`<li><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg>${t}</li>`).join('');
+$('#faqs').innerHTML=[
+['¿Cómo agendo una cita?','Escríbenos por WhatsApp al 312 387 3693 con tu nombre y lo que necesitas. Te respondemos con los horarios disponibles.'],
+['¿Cuál es el horario?','Lunes a viernes de 9:00 a. m. a 5:00 p. m. y sábados de 9:00 a. m. a 1:00 p. m. Los domingos no hay atención.'],
+['¿Dónde queda la clínica?','En la Calle 174 # 45-24, en el norte de Bogotá, junto a la Autopista Norte. Arriba está el mapa.'],
+['¿Duele el tratamiento?','Depende del procedimiento. En los que lo requieren se usa anestesia local. Si sientes nervios, cuéntanos antes de empezar.'],
+['¿Cuánto dura la ortodoncia?','Cambia según cada caso. Después de la valoración te damos un tiempo estimado.'],
+['¿Cuánto cuesta mi tratamiento?','Depende de lo que necesites. Después de revisarte recibes un presupuesto para decidir con calma.']
+].map(q=>`<details><summary>${q[0]}</summary><div>${q[1]}</div></details>`).join('');
+
+const fw=()=>wa($('#fs'),`Hola${$('#fn').value.trim()?', soy '+$('#fn').value.trim():''}. Quiero una cita para ${$('#ft').value.toLowerCase()}. Me queda mejor: ${$('#fh').value.toLowerCase()}.`);
+$('#f').oninput=fw;$('#f').onsubmit=e=>{e.preventDefault();fw();$('#fs').click()};fw();
+
+const clock=()=>{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/Bogota',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date()).map(x=>[x.type,x.value]));
+const d=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(p.weekday),h=+p.hour+p.minute/60,c=d==0?0:d==6?13:17,on=c&&h>=9&&h<c;
+$('[data-dot]').classList.toggle('on',!!on);
+$('[data-open]').textContent=on?`Abierto ahora, hasta ${c==13?'la 1':'las 5'} p. m.`:c&&h<9?'Cerrado ahora, abrimos hoy a las 9 a. m.':`Cerrado ahora, abrimos ${d==6?'el lunes':'mañana'} a las 9 a. m.`;
+$$('#hrs tr').forEach(r=>r.classList.toggle('now',+r.dataset.d==(d>0&&d<6?1:d)))};clock();setInterval(clock,60000);
+
+// el mapa de Google carga en el sitio publicado; la vista previa de Claude lo bloquea
+if(!/claude/.test(location.hostname)&&self===top)$('#gm').innerHTML='<iframe title="Mapa de Oral Dent Integral Plus" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1600!2d-74.0467889!3d4.7547082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f8521ead1c549%3A0xd5d29fd91d9f3be4!2sOral%20Dent%20Integral%20Plus!5e0!3m2!1ses!2sco!4v1797376116871!5m2!1ses!2sco"></iframe>';
+}
+</script>
+</body>
+</html>
